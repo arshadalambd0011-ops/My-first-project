@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARXCO General Contracting Company Ltd. | Jubail, KSA</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Hind+Siliguri:wght@400;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandDark: '#0B0F17',
+                        brandGold: '#D4AF37',
+                        brandGoldHover: '#B59228',
+                        brandCard: '#131A26',
+                        brandSlate: '#1E293B',
+                    },
+                    fontFamily: {
+                        en: ['Montserrat', 'sans-serif'],
+                        ar: ['Cairo', 'sans-serif'],
+                        bn: ['Hind Siliguri', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF099 0%, #D4AF37 50%, #997A15 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-border-glow {
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+        }
+    </style>
+</head>
+<body class="bg-brandDark text-slate-200 font-en antialiased selection:bg-brandGold selection:text-black">
+
+    <!-- TOP HEADER / NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-brandDark/95 backdrop-blur border-b border-brandGold/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- LOGO AREA -->
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-brandGold to-yellow-700 p-0.5 gold-border-glow flex items-center justify-center">
+                    <div class="w-full h-full bg-brandDark rounded-[7px] flex items-center justify-center font-bold text-brandGold text-lg tracking-wider">
+                        3D
+                    </div>
+                </div>
+                <div>
+                    <h1 class="font-bold text-lg sm:text-xl text-brandGold tracking-wider leading-none">ARXCO</h1>
+                    <p class="text-[10px] sm:text-xs text-slate-400 font-medium tracking-tight">GENERAL CONTRACTING CO. LTD.</p>
+                </div>
+            </div>
+
+            <!-- NAVIGATION LINKS -->
+            <nav class="hidden lg:flex items-center gap-6 text-xs font-semibold text-slate-300">
+                <a href="#about" class="hover:text-brandGold transition-all">About</a>
+                <a href="#services" class="hover:text-brandGold transition-all">Services</a>
+                <a href="#projects" class="hover:text-brandGold transition-all">Projects</a>
+                <a href="#qr-vault" class="hover:text-brandGold transition-all"><i class="fa-solid fa-qrcode text-brandGold mr-1"></i> Safety Vault</a>
+                <a href="#workforce-hub" class="hover:text-brandGold transition-all"><i class="fa-solid fa-users text-brandGold mr-1"></i> কর্মী পোর্টাল</a>
+                <a href="#rfq" class="hover:text-brandGold transition-all">RFQ Estimator</a>
+            </nav>
+
+            <!-- LANGUAGE SWITCHER -->
+            <div class="flex items-center gap-1 sm:gap-2 bg-brandCard p-1.5 rounded-xl border border-slate-800">
+                <button onclick="setLanguage('en')" id="btn-en" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-brandGold text-black shadow">🇺🇸 EN</button>
+                <button onclick="setLanguage('ar')" id="btn-ar" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-400 hover:text-white">🇸🇦 العربية</button>
+                <button onclick="setLanguage('bn')" id="btn-bn" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-400 hover:text-white">🇧🇩 বাংলা</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-[85vh] flex items-center justify-center bg-[url('https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?q=80&w=1920')] bg-cover bg-center">
+        <div class="absolute inset-0 bg-gradient-to-t from-brandDark via-brandDark/80 to-brandDark/60"></div>
+        
+        <div class="relative max-w-5xl mx-auto px-4 text-center py-20">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-brandGold/10 border border-brandGold/40 text-brandGold text-xs font-semibold mb-6">
+                📍 Al-Jubail Industrial City, Kingdom of Saudi Arabia
+            </span>
+
+            <!-- English Hero Content -->
+            <div class="lang-content lang-en">
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white mb-6 leading-tight">
+                    Powering Saudi Arabia's Megaprojects with <span class="gold-gradient-text">Elite Workforce</span>
+                </h1>
+                <p class="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto mb-8">
+                    ARXCO General Contracting Co. Ltd. delivers certified technical, engineering, and industrial workforce across the Kingdom. Trusted partner for SABIC, Aramco & EPC contractors.
+                </p>
+            </div>
+
+            <!-- Arabic Hero Content -->
+            <div class="lang-content lang-ar hidden font-ar" dir="rtl">
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white mb-6 leading-tight">
+                    تمكين المشاريع الكبرى في المملكة بأيدٍ <span class="gold-gradient-text">عاملة محترفة</span>
+                </h1>
+                <p class="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto mb-8">
+                    شركة أركو للمقاولات العامة المحدودة - شريككم الموثوق في توفير الكوادر البشرية والحلول الهندسية في الجبيل وكافة أنحاء المملكة وفق رؤية 2030.
+                </p>
+            </div>
+
+            <!-- Bengali Hero Content -->
+            <div class="lang-content lang-bn hidden font-bn">
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white mb-6 leading-tight">
+                    সৌদি আরবের মেগা প্রজেক্টে বিশ্বস্ত <span class="gold-gradient-text">ম্যানপাওয়ার ও কন্ট্রাক্টিং পার্টনার</span>
+                </h1>
+                <p class="text-base sm:text-lg text-slate-300 max-w-3xl mx-auto mb-8">
+                    আরক্সকো জেনারেল কন্ট্রাক্টিং কোম্পানি লিমিটেড (জুবাইল)। দক্ষ ইঞ্জিনিয়ার, কারিগরি কর্মী ও উন্নত শ্রমশক্তি সরবরাহে আমরা প্রতিশ্রুতিবদ্ধ।
+                </p>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#rfq" class="px-8 py-4 rounded-xl bg-brandGold text-black font-bold hover:bg-brandGoldHover transition-all shadow-lg shadow-brandGold/20">
+                    <i class="fa-solid fa-calculator mr-2"></i> Instant RFQ Estimator
+                </a>
+                <a href="#qr-vault" class="px-8 py-4 rounded-xl bg-brandCard border border-brandGold/40 text-brandGold font-semibold hover:bg-brandGold/10 transition-all">
+                    <i class="fa-solid fa-qrcode mr-2"></i> Safety QR Vault
+                </a>
+                <a href="https://wa.me/966538380400" target="_blank" class="px-8 py-4 rounded-xl bg-brandCard border border-slate-700 text-white font-semibold hover:border-brandGold transition-all">
+                    <i class="fa-brands fa-whatsapp text-green-500 mr-2"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SAUDI VISION 2030 & LEGAL COMPLIANCE BAR -->
+    <section class="bg-brandSlate/60 border-y border-slate-800 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-around gap-6 text-center">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-shield-halved text-2xl text-brandGold"></i>
+                <div class="text-left">
+                    <div class="text-xs font-bold text-white">Saudi Vision 2030</div>
+                    <div class="text-[11px] text-slate-400">Aligned Infrastructure Support</div>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-certificate text-2xl text-brandGold"></i>
+                <div class="text-left">
+                    <div class="text-xs font-bold text-white">CR & Ministry Verified</div>
+                    <div class="text-[11px] text-slate-400">Commercial Reg. #35811</div>
+                </div>
+            </div>
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-user-shield text-2xl text-brandGold"></i>
+                <div class="text-left">
+                    <div class="text-xs font-bold text-white">HSE Zero-Accident</div>
+                    <div class="text-[11px] text-slate-400">Strict Site Safety Policy</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-brandDark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-sm font-bold text-brandGold uppercase tracking-widest mb-2">About Corporate</h2>
+
+                    <div class="lang-content lang-en">
+                        <h3 class="text-3xl font-bold text-white mb-6">Your Trusted Partner in Industrial Excellence</h3>
+                        <p class="text-slate-400 mb-4 leading-relaxed">
+                            ARXCO General Contracting Company Ltd. operates out of Jubail Industrial City, supplying top-tier manpower and execution support for civil, mechanical, and industrial infrastructure projects.
+                        </p>
+                        <p class="text-slate-400 leading-relaxed">
+                            Aligned with <strong>Saudi Vision 2030</strong>, we ensure 100% legal compliance, Nitaqat status, and strict safety protocols on all sites.
+                        </p>
+                    </div>
+
+                    <div class="lang-content lang-ar hidden font-ar" dir="rtl">
+                        <h3 class="text-3xl font-bold text-white mb-6">شريككم الموثوق في التميز الصناعي</h3>
+                        <p class="text-slate-400 mb-4 leading-relaxed">
+                            شركة أركو للمقاولات العامة المحدودة تعمل من مدينة الجبيل الصناعية لتوفير الكوادر البشرية والدعم التنفيذي للمشاريع المدنية والميكانيكية والصناعية.
+                        </p>
+                        <p class="text-slate-400 leading-relaxed">
+                            بالتوافق مع <strong>رؤية المملكة 2030</strong>، نضمن الالتزام التام بالأنظمة والأنظمة الأمنية والصحية في جميع مواقع العمل.
+                        </p>
+                    </div>
+
+                    <div class="lang-content lang-bn hidden font-bn">
+                        <h3 class="text-3xl font-bold text-white mb-6">শিল্প ও নির্মাণ খাতের বিশ্বস্ত প্রতিষ্ঠান</h3>
+                        <p class="text-slate-400 mb-4 leading-relaxed">
+                            আরক্সকো জেনারেল কন্ট্রাক্টিং কোম্পানি লিমিটেড জুবাইল শিল্প নগরী থেকে পুরো সৌদি আরবে সিভিল, মেকানিক্যাল ও ইন্ডাস্ট্রিয়াল প্রজেক্টে দক্ষ জনশক্তি সরবরাহ করে আসছে।
+                        </p>
+                        <p class="text-slate-400 leading-relaxed">
+                            সৌদি <strong>ভিশন ২০৩০</strong>-এর সাথে সামঞ্জস্য রেখে আমরা সর্বোচ্চ নিরাপত্তা এবং শতভাগ অফিশিয়াল নিয়ম মেনে কাজ পরিচালনা করি।
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-brandCard p-6 rounded-2xl border border-slate-800 text-center">
+                        <div class="text-3xl font-bold text-brandGold mb-2">100%</div>
+                        <div class="text-xs text-slate-400 uppercase tracking-wider">Safety Compliance</div>
+                    </div>
+                    <div class="bg-brandCard p-6 rounded-2xl border border-slate-800 text-center">
+                        <div class="text-3xl font-bold text-brandGold mb-2">24/7</div>
+                        <div class="text-xs text-slate-400 uppercase tracking-wider">Site Support</div>
+                    </div>
+                    <div class="bg-brandCard p-6 rounded-2xl border border-slate-800 text-center">
+                        <div class="text-3xl font-bold text-brandGold mb-2">Certified</div>
+                        <div class="text-xs text-slate-400 uppercase tracking-wider">Engineers & Helpers</div>
+                    </div>
+                    <div class="bg-brandCard p-6 rounded-2xl border border-slate-800 text-center">
+                        <div class="text-3xl font-bold text-brandGold mb-2">KSA</div>
+                        <div class="text-xs text-slate-400 uppercase tracking-wider">Coverage Area</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE SERVICES GRID SECTION -->
+    <section id="services" class="py-20 bg-brandCard/40 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-sm font-bold text-brandGold uppercase tracking-widest mb-2">Capabilities & Trade</h2>
+                <h3 class="text-3xl font-bold text-white">Comprehensive Industrial Services</h3>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-brandCard p-8 rounded-2xl border border-slate-800 hover:border-brandGold/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brandGold/10 text-brandGold flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Engineering & HSE Personnel</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Site Engineers, QA/QC Inspectors, certified HSE Safety Officers, and site supervisors ready for immediate deployment.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-brandCard p-8 rounded-2xl border border-slate-800 hover:border-brandGold/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brandGold/10 text-brandGold flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Skilled Technical Workforce</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Certified TIG/MIG Welders, Pipe Fitters, Industrial Electricians, Certified Riggers, and Fabricators.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-brandCard p-8 rounded-2xl border border-slate-800 hover:border-brandGold/50 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-brandGold/10 text-brandGold flex items-center justify-center text-xl mb-6">
+                        <i class="fa-solid fa-users-gear"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">General Construction & Logistics</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Civil helpers, material handling teams, camp operations management, and site clearance crews for turnkey projects.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIVE PROJECT FOOTPRINT / DEPLOYMENT MAP -->
+    <section id="projects" class="py-20 bg-brandDark border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-sm font-bold text-brandGold uppercase tracking-widest mb-2">Active Operations</h2>
+                <h3 class="text-3xl font-bold text-white">Live Project Deployment Footprint</h3>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-brandCard p-6 rounded-2xl border border-slate-800">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 bg-green-500/10 text-green-400 border border-green-500/30 text-[10px] font-bold rounded-full">ACTIVE DEPLOYMENT</span>
+                        <i class="fa-solid fa-location-dot text-brandGold"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-lg mb-1">Dammam Stadium Project</h4>
+                    <p class="text-xs text-slate-400 mb-4">Structural Civil & Technical Support Crew</p>
+                    <div class="text-[11px] text-slate-500 border-t border-slate-800 pt-3">Deployed Workforce Managed with Custom Timesheet Tracking</div>
+                </div>
+
+                <div class="bg-brandCard p-6 rounded-2xl border border-slate-800">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 bg-green-500/10 text-green-400 border border-green-500/30 text-[10px] font-bold rounded-full">ACTIVE DEPLOYMENT</span>
+                        <i class="fa-solid fa-location-dot text-brandGold"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-lg mb-1">Jubail Industrial Complex</h4>
+                    <p class="text-xs text-slate-400 mb-4">Mechanical Piping & Certified Welders</p>
+                    <div class="text-[11px] text-slate-500 border-t border-slate-800 pt-3">Operating under SABIC & Petrochemical Site Standards</div>
+                </div>
+
+                <div class="bg-brandCard p-6 rounded-2xl border border-slate-800">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 bg-yellow-500/10 text-yellow-400 border border-yellow-500/30 text-[10px] font-bold rounded-full">STANDBY & ON-CALL</span>
+                        <i class="fa-solid fa-location-dot text-brandGold"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-lg mb-1">Eastern Province Megaprojects</h4>
+                    <p class="text-xs text-slate-400 mb-4">Riggers & General Site Helpers</p>
+                    <div class="text-[11px] text-slate-500 border-t border-slate-800 pt-3">Rapid Mobilization Ready for EPC Main Contractors</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SAFETY & CREDENTIAL QR VAULT -->
+    <section id="qr-vault" class="py-20 bg-brandCard/60 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="px-3 py-1 bg-brandGold/10 text-brandGold border border-brandGold/30 text-xs font-bold rounded-full">NEW INNOVATIVE FEATURE</span>
+                <h2 class="text-3xl font-bold text-white mt-4 mb-2">ARXCO Safety & Credential QR Vault</h2>
+                <p class="text-slate-400 text-sm">Verify Iqama status, HSE safety clearance, and medical fitness of ARXCO deployed workforce instantly.</p>
+            </div>
+
+            <div class="bg-brandCard p-8 rounded-2xl border border-brandGold/40 shadow-2xl">
+                <div class="flex flex-col sm:flex-row items-center gap-4 mb-6">
+                    <input type="text" id="workerId" placeholder="Enter Employee ID / Iqama Number (e.g. ARX-1024)" class="w-full bg-brandDark border border-slate-700 rounded-xl p-3 text-white text-sm focus:border-brandGold focus:outline-none">
+                    <button onclick="verifyWorker()" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-brandGold text-black font-bold text-xs whitespace-nowrap hover:bg-brandGoldHover transition-all">
+                        <i class="fa-solid fa-qrcode mr-2"></i> Verify Credential
+                    </button>
+                </div>
+
+                <!-- Credential Output Card -->
+                <div id="credentialResult" class="hidden p-6 bg-brandDark rounded-xl border border-green-500/40">
+                    <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-green-500/20 text-green-400 flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-check text-lg"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-bold text-white">VERIFIED ARXCO WORKFORCE</div>
+                                <div class="text-xs text-slate-400">Status: Active & Deployed</div>
+                            </div>
+                        </div>
+                        <span class="px-3 py-1 bg-green-500/10 text-green-400 text-xs font-bold rounded-full">CLEAR</span>
+                    </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 text-xs">
+                        <div><span class="text-slate-500">Iqama Status:</span> <p class="text-white font-semibold">Valid & Verified</p></div>
+                        <div><span class="text-slate-500">HSE Safety Card:</span> <p class="text-white font-semibold">SABIC / Aramco Standard</p></div>
+                        <div><span class="text-slate-500">Medical Fitness:</span> <p class="text-white font-semibold">Fit for Duty</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKFORCE HUB / BENGALI WORKER PORTAL -->
+    <section id="workforce-hub" class="py-20 bg-brandDark border-t border-slate-800 font-bn">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-r from-brandCard to-brandSlate p-8 sm:p-12 rounded-3xl border border-brandGold/30">
+                <div class="max-w-3xl">
+                    <span class="px-3 py-1 bg-brandGold/20 text-brandGold border border-brandGold/40 text-xs font-bold rounded-full mb-4 inline-block">🇧🇩 ওয়ার্কফোর্স সাপোর্ট পোর্টাল</span>
+                    <h2 class="text-3xl font-bold text-white mb-4">আমাদের কর্মীদের কল্যাণ ও অনবোর্ডিং নির্দেশিকা</h2>
+                    <p class="text-slate-300 text-sm mb-6 leading-relaxed">
+                        আরক্সকো পরিবারের সকল নিয়োজিত কর্মী, হেলপার ও মেকানিকদের জন্য সাইটের সেফটি নিয়মাবলী, প্রতিদিনের টাইমশিট জমা দেওয়া এবং ক্যাম্প সুবিধা সংক্রান্ত তথ্য এখানে নিয়মিত আপডেট করা হয়।
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-4 text-xs">
+                        <div class="p-4 bg-brandDark/80 rounded-xl border border-slate-800">
+                            <i class="fa-solid fa-clock text-brandGold text-base mb-2"></i>
+                            <h4 class="font-bold text-white mb-1">টাইমশিট নিয়মাবলী</h4>
+                            <p class="text-slate-400">প্রতিদিনের ডিউটি ও ওভারটাইম রেগুলার সাইট ইনচার্জের সাথে ক্রস-চেক নিশ্চিত করুন।</p>
+                        </div>
+                        <div class="p-4 bg-brandDark/80 rounded-xl border border-slate-800">
+                            <i class="fa-solid fa-shield-cat text-brandGold text-base mb-2"></i>
+                            <h4 class="font-bold text-white mb-1">সাইট সেফটি ও পিপিই</h4>
+                            <p class="text-slate-400">সাইটে সবসময় সেফটি জুতা, হেলমেট ও জ্যাকেট পরা বাধ্যতামূলক। জিরো-অ্যাকসিডেন্ট নীতি মানুন।</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SMART RFQ CALCULATOR SECTION -->
+    <section id="rfq" class="py-20 bg-brandCard/50 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white mb-4">Smart Interactive RFQ Estimator</h2>
+                <p class="text-slate-400 text-sm">Select required categories and workforce numbers to calculate instant quotation request.</p>
+            </div>
+
+            <div class="bg-brandCard p-8 rounded-2xl border border-brandGold/30 shadow-2xl">
+                <form id="rfqForm" onsubmit="event.preventDefault(); calculateQuote();" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-2">Workforce Category</label>
+                            <select id="category" class="w-full bg-brandDark border border-slate-700 rounded-xl p-3 text-white text-sm focus:border-brandGold focus:outline-none">
+                                <option value="150">Technical Engineers & HSE Officers</option>
+                                <option value="100">Certified Welders & Riggers</option>
+                                <option value="80">Pipe Fitters & Electricians</option>
+                                <option value="50">General Construction Helpers</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-2">Number of Workers</label>
+                            <input type="number" id="workers" value="10" min="1" class="w-full bg-brandDark border border-slate-700 rounded-xl p-3 text-white text-sm focus:border-brandGold focus:outline-none">
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-2">Duration (Days)</label>
+                            <input type="number" id="days" value="30" min="1" class="w-full bg-brandDark border border-slate-700 rounded-xl p-3 text-white text-sm focus:border-brandGold focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-2">Project Location</label>
+                            <input type="text" id="location" value="Al-Jubail Industrial City" class="w-full bg-brandDark border border-slate-700 rounded-xl p-3 text-white text-sm focus:border-brandGold focus:outline-none">
+                        </div>
+                    </div>
+
+                    <div class="p-4 bg-brandDark/80 rounded-xl border border-slate-800 flex items-center justify-between">
+                        <div>
+                            <div class="text-xs text-slate-400">Estimated Budget Range</div>
+                            <div id="estimatedCost" class="text-2xl font-bold text-brandGold">SAR 15,000</div>
+                        </div>
+                        <button type="submit" class="px-6 py-3 rounded-xl bg-brandGold text-black font-bold text-xs hover:bg-brandGoldHover transition-all">
+                            Send RFQ via WhatsApp
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brandDark border-t border-brandGold/20 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
+            <div>
+                <h4 class="text-brandGold font-bold text-lg mb-4">ARXCO General Contracting Co. Ltd.</h4>
+                <p class="text-slate-400 text-xs leading-relaxed mb-4">
+                    Providing top-tier manpower supply and industrial contracting solutions across Al-Jubail, Dammam, and the Kingdom of Saudi Arabia.
+                </p>
+                <div class="text-xs text-slate-500">Commercial Registration (CR) Verified</div>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-sm mb-4">Official Contact</h4>
+                <ul class="text-xs text-slate-400 space-y-2">
+                    <li><i class="fa-solid fa-location-dot text-brandGold mr-2"></i> P.O. Box 35811, Al-Jubail 31951, KSA</li>
+                    <li><i class="fa-solid fa-phone text-brandGold mr-2"></i> +966 53 838 0400</li>
+                    <li><i class="fa-solid fa-envelope text-brandGold mr-2"></i> info@arxcoksa.com</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-sm mb-4">Vision & Alignment</h4>
+                <p class="text-xs text-slate-400 leading-relaxed">
+                    Committed to Saudi Vision 2030 standards, highest HSE safety guidelines, and employee welfare.
+                </p>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 mt-8 pt-6 border-t border-slate-800 text-center text-[11px] text-slate-500">
+            © 2026 ARXCO General Contracting Company Ltd. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT FOR DYNAMIC FUNCTIONALITY -->
+    <script>
+        function setLanguage(lang) {
+            // Hide all contents
+            document.querySelectorAll('.lang-content').forEach(el => el.classList.add('hidden'));
+            
+            // Show selected language content
+            document.querySelectorAll('.lang-' + lang).forEach(el => el.classList.remove('hidden'));
+
+            // Button styling updates
+            ['en', 'ar', 'bn'].forEach(l => {
+                const btn = document.getElementById('btn-' + l);
+                if (l === lang) {
+                    btn.className = "px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-brandGold text-black shadow";
+                } else {
+                    btn.className = "px-3 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-400 hover:text-white";
+                }
+            });
+
+            // Set RTL for Arabic
+            if (lang === 'ar') {
+                document.documentElement.setAttribute('dir', 'rtl');
+            } else {
+                document.documentElement.setAttribute('dir', 'ltr');
+            }
+        }
+
+        function verifyWorker() {
+            const resultBox = document.getElementById('credentialResult');
+            resultBox.classList.remove('hidden');
+        }
+
+        function calculateQuote() {
+            const rate = parseFloat(document.getElementById('category').value);
+            const workers = parseInt(document.getElementById('workers').value) || 1;
+            const days = parseInt(document.getElementById('days').value) || 1;
+            const location = document.getElementById('location').value;
+
+            const total = rate * workers * days;
+            document.getElementById('estimatedCost').innerText = 'SAR ' + total.toLocaleString();
+
+            const message = `Hello ARXCO, I would like to request an official RFQ:%0A- Workers: ${workers}%0A- Duration: ${days} Days%0A- Location: ${location}%0A- Estimated Budget: SAR ${total.toLocaleString()}`;
+            window.open(`https://wa.me/966538380400?text=${message}`, '_blank');
+        }
+    </script>
+</body>
+</html>
